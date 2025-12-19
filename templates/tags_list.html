@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Tags</title>
+</head>
+
+<body>
+
+    <h1>Tags</h1>
+
+    <ul>
+        {% for tag in tags %}
+        <li>{{ tag.name }}</li>
+        {% empty %}
+        <li>Heç bir tag yoxdur</li>
+        {% endfor %}
+    </ul>
+
+</body>
+
+</html>
